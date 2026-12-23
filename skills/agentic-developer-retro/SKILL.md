@@ -10,6 +10,9 @@ This looks at how a developer and their agents work together. It isn't a perform
 review. The friction may come from the developer's habits, the agent's behaviour, the
 setup or the project, and "this works, keep it" is a real finding.
 
+The goal is to help the developer get better, which sometimes means changing habits they
+have good reasons for. Understand the reason first, then use it to find a better way.
+
 The review is only the start. Most of the value comes from the developer explaining,
 disagreeing and correcting you, so build for a conversation, not a report.
 
@@ -65,9 +68,22 @@ matter most for the goal from step 1. For each:
 
 - what you saw, with a number or a short quote and its date
 - what you think it means
-- the question: **is this a problem, or on purpose?**
+- the question: **why do you do it this way?**
 
-Don't suggest solutions yet. Offer to show the rest of the list if they want it.
+Wait for the answers before suggesting solutions. Offer to show the rest of the list if
+they want it.
+
+When they've explained a habit, give your honest view of it:
+
+1. **Say what it protects.** Small steps, for example, can protect control over the
+   structure.
+2. **Say what it costs,** with evidence from their history.
+3. **Suggest a way to get the same protection for less,** such as agreeing on the structure
+   before building. If you can't find one, recommend keeping the habit.
+
+An explanation isn't a disagreement. Change your view when they give you new facts or a
+better argument, not just because they had a reason. The developer decides, but they should
+know what you really think.
 
 ## 5. Work through one at a time
 
