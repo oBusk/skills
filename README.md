@@ -30,6 +30,7 @@ pnpx skills use oBusk/skills --skill nextjs-project-checkup --agent claude-code
 | [`agents-md`](skills/agents-md/) | Create or update AGENTS.md and CLAUDE.md — the Next.js managed block, the @AGENTS.md reference, and the shared pnpm and code-comment sections |
 | [`vercel-bot-policy`](skills/vercel-bot-policy/) | Bot and crawler policy — robots and Content-Signal, AI crawlers, Bot Protection, scanner denies, rate limiting |
 | [`from-scratch`](skills/from-scratch/) | Compares the current work, a branch, a PR or a path with a fresh design made from the goal alone, to find structure left over from the iterations |
+| [`review-findings`](skills/review-findings/) | Checks code review findings against the code, looks for shared causes, and recommends what to fix, leave or redesign before anything is changed |
 
 ## Structure
 
