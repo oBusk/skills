@@ -53,7 +53,8 @@ met. For a path, there is no baseline.
 3. **Compare.** For each difference between its design and ours: is ours deliberate,
    better, or just left over from how we got here?
 4. **Recommend** what to keep, change and delete, most important first. "Keep it as it
-   is" is a valid answer. If the leftover structure comes from earlier in the branch,
+   is" is a valid answer. For each change, say how you'd prove the behaviour is still the
+   same. My choice approves the change and the proof. If the leftover structure comes from earlier in the branch,
    say so and suggest running this on the whole branch. Don't edit anything until I
    choose.
 5. **Clean up.** Remove the temporary worktree you made.
